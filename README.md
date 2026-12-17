@@ -8,7 +8,11 @@ Each series lives in its own folder. Open a folder for the written steps that ma
 
 | Series | Folder | YouTube |
 |--------|--------|---------|
-| Local LLMs | [Local LLMs](./Local%20LLMs/) | Coming soon |
+| Local LLMs | [Local LLMs](./Local%20LLMs/) | [Watch](https://youtu.be/H59bge3X7Xw) |
+
+### Local LLMs
+
+- [Save Money on AI: How to Run Local Models with Ollama](./Local%20LLMs/save-money-on-ai-ollama.md) — [YouTube](https://youtu.be/H59bge3X7Xw)
 
 More series will be added here as new videos are published.
 
